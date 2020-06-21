@@ -16,7 +16,7 @@ That folder will contain a set of folders and two text files.
 
 *Note: the exportsPaths.txt file will contain "AKA_Export" in the paths, as the timestamp gets appended to the folder last.*
 
-In addition there will be a folder named for each individual evidence source.  In the case of a volume source, this will just be a folder named "vol.  Each of those folders will contain subfolders breaking out and containing each type of artifact extracted and processed.
+In addition there will be a folder named for each individual evidence source.  In the case of a volume source, this will just be a folder named "mounted_volumes".  Each of those folders will contain subfolders breaking out and containing each type of artifact extracted and processed.
 
 *Note: There may be folders listed in the exportsPaths.txt file that don't exist.  This occurs if the target artifact either did not exist, or could not be extracted.  The empty folders are removed, but remain in the log.*
 
