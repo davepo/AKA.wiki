@@ -27,15 +27,15 @@ In addition there will be a folder named for each individual evidence source.  I
 _These are the folder names that could appear under the evidence source folder._
 
 > AV_Logs <br />
-> Event_Logs
-> MFT
-> Prefetch
-> Registry_Files
-> Thumbcache_Files
-> USB
-> User_Jumplist_Files
-> User_LNK_Files
-> WBEM_Repository
+> Event_Logs <br />
+> MFT <br />
+> Prefetch <br />
+> Registry_Files <br />
+> Thumbcache_Files <br />
+> USB <br />
+> User_Jumplist_Files <br />
+> User_LNK_Files <br />
+> WBEM_Repository <br />
 
 Event logs, MFT's, prefetch files, jumplist files, and lnk files will all be parsed into csv's which will be located in the same folders as the artifacts.
 
