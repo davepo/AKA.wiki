@@ -19,3 +19,20 @@ If this project is useful to you, great.  If not, don't use it.  Feel free to of
 1) A Windows system. (I've only tested this on up-to-date Windows 10 x64 systems.)
 
 2) Ruby, which can be downloaded and installed from here: https://rubyinstaller.org/
+
+## Acknowledgements 
+AKA relies on a bunch of other pretty great tools that it downloads and runs.  The tools and their authors include:
+
+#### The Ruby gem [down](https://rubygems.org/gems/down) by Janko Marohnić
+
+#### The Ruby gem [rubyzip](https://rubygems.org/gems/rubyzip) by Alexander Simonov
+
+#### Joakim Schicht's [Mft2Csv](https://github.com/jschicht/Mft2Csv) and [RawCopy](https://github.com/jschicht/RawCopy)
+
+#### Harlan Carvey's [RegRipper](https://github.com/keydet89/RegRipper2.8)
+
+#### Eric Zimmerman's [tools](https://ericzimmerman.github.io/#!index.md)
+
+#### Brian Carrier's [The Sleuth Kit](https://github.com/sleuthkit/sleuthkit/releases/download/sleuthkit-4.9.0/sleuthkit-4.9.0-win32.zip)
+
+#### [Arsenal Imager Mounter](https://github.com/ArsenalRecon/Arsenal-Image-Mounter) 
