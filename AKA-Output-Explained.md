@@ -16,10 +16,27 @@ That folder will contain a set of folders and two text files.
 
 *Note: the exportsPaths.txt file will contain "AKA_Export" in the paths, as the timestamp gets appended to the folder last.*
 
-In addition there will be a folder named for each individual evidence source.  In the case of a volume source, this will just be a folder named "mounted_volumes".  Each of those folders will contain subfolders breaking out and containing each type of artifact extracted and processed.
+In addition there will be a folder named for each individual evidence source.  In the case of a volume source, this will just be a folder named "mounted_volumes".  
+   - Each of those folders will contain a sub-folder for each volume, labeled with whatever letter it mounted as locally.
+      - Each of those folders will contain sub-folders breaking out the extracted artifacts into their respective categories.
+         - If applicable, the artifacts will be broken into folders names after the username folder they were extracted from.
 
 *Note: There may be folders listed in the exportsPaths.txt file that don't exist.  This occurs if the target artifact either did not exist, or could not be extracted.  The empty folders are removed, but remain in the log.*
 
-## List of artifact types targeted
-_Coming soon..._
+## List of targeted artifact categories
+_These are the folder names that could appear under the evidence source folder._
 
+> AV_Logs <br />
+> Event_Logs
+> MFT
+> Prefetch
+> Registry_Files
+> Thumbcache_Files
+> USB
+> User_Jumplist_Files
+> User_LNK_Files
+> WBEM_Repository
+
+Event logs, MFT's, prefetch files, jumplist files, and lnk files will all be parsed into csv's which will be located in the same folders as the artifacts.
+
+Registry files will be ripped by RegRipper and output to the same folders as the artifacts.
