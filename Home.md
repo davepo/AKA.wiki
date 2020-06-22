@@ -33,6 +33,8 @@ AKA relies on a bunch of other pretty great tools that it downloads and runs.  T
 
 #### Eric Zimmerman's [tools](https://ericzimmerman.github.io/#!index.md)
 
+#### Mark Russinovich's [Autoruns](https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns)
+
 #### Brian Carrier's [The Sleuth Kit](https://github.com/sleuthkit/sleuthkit/releases/download/sleuthkit-4.9.0/sleuthkit-4.9.0-win32.zip)
 
-#### [Arsenal Imager Mounter](https://github.com/ArsenalRecon/Arsenal-Image-Mounter) 
+#### Arsenal Recon's [Arsenal Imager Mounter](https://github.com/ArsenalRecon/Arsenal-Image-Mounter) 
