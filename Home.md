@@ -2,13 +2,13 @@
 
 ## Overview
 
-AKA uses a custom EnPack (AKA_Triage_Tool.EnPack) for OpenText Encase or a standalone Ruby script (aka.rb) to automatically exports useful DFIR artifacts from evidence images and then triggers a set of Ruby scripts to automate parsing and filtering those artifacts with additional tools.  It also mounts the associated evidence files as read-only and AV scans them with Windows Defender.  
+AKA uses a custom EnPack (AKA_Triage_Tool.EnPack) for OpenText Encase or a standalone Ruby script (aka.rb) to automatically exports useful DFIR artifacts from evidence and then triggers a set of Ruby scripts to automate parsing and filtering those artifacts with additional tools.  It also attempts to mount the associated evidence as read-only (if not already mounted) and AV scan it with Windows Defender.  
 
-AKA isn't trying to reinvent the wheel, it's just providing an axle for a bunch of free/opensource wheels built by much smarter wheel makers to rotate on.
+AKA isn't trying to reinvent the wheel, it's providing an axle and steering column for a bunch of free/opensource wheels built by much smarter wheel makers.
 
 ## Intentions
 
-I'd like this project to be useful to analysts both as a free/open-source tool as well as an analysis quick reference through the README files and  wiki page.  My hope is that junior analysts will be able to use it as a learning tool that can be used in both practice and real world environments.
+I'd like this project to be useful to analysts both as a free/open-source tool as well as an analysis quick reference through the README files and wiki page.  My hope is that junior analysts will be able to use it as a learning tool that can be used in both practice and real-world environments.
 
 ## Aside
 
