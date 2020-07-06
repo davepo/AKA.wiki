@@ -26,11 +26,11 @@
 * Contains subkeys that specify DLL's to load when Internet Explorer starts.
 
 ### Boot Execute Key
-* Located as the 'Session Manager' key in the SYSTEM registry hive.
+* Located as the '...\Session Manager' key in the SYSTEM registry hive.
 * smss.exe will launch anything in the key.
 
 ### Services
-* Located in the system hive under the 'CurrentControlSet\services' key.
+* Located in the system hive under the '...\CurrentControlSet\services' key.
 * Located in the SOFTWARE hive under '...Run\Services\Once' and '...Run\Services' keys.
 * Malicious files can be placed in the key or setup to run when a service in the key fails to start.
 
