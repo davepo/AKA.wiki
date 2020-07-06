@@ -2,7 +2,7 @@
 
 ***Document Incomplete - Notes not yet added***
 
-##### Notes on items to consider when investigating evidence of execution. This is not an all-encompassing list and is presented in no particular order.
+##### Notes on items to consider when investigating evidence of malware persistence. This is not an all-encompassing list and is presented in no particular order.
 
 ## Registry Keys
 ### Run/RunOnce
