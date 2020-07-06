@@ -1,4 +1,4 @@
-# Extracted Artifacts
+# AKA Extracted Artifacts
 
 ##### The following is a list of artifacts extracted from the input evidence by AKA.  The list is presented in no particular order.
 
