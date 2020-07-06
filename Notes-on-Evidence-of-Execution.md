@@ -1,7 +1,6 @@
 # Evidence of Execution 
 
-##### Notes on items to consider when investigating evidence of execution.
-##### This is not an all encompassing list, and is presented in no particular order.
+##### Notes on items to consider when investigating evidence of execution. This is not an all-encompassing list and is presented in no particular order.
 
 ### Amcache
 * Amcache.hve, a registry file located in Windows\Appcompat\Programs
@@ -31,8 +30,8 @@
 
 ### Background Activity Monitor (BAM)
 * Located in the SYSTEM registry hive
-* Tracks background applications paths, executables, and last time executed.
+* Tracks background application paths, executables, and last time executed.
 
 ### USN Journal
 * An NTFS metafile named $Extend\$UsnJrnl that maintains a record of changes made to files on the volume.
-_Note: This is not currenly extracted by AKA, but will be added in a future update._
+_Note: This is not currently extracted by AKA, but will be added in a future update._
