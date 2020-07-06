@@ -1,6 +1,7 @@
 # Evidence of Execution 
 
 ##### Notes on items to consider when investigating evidence of execution. This is not an all-encompassing list and is presented in no particular order.
+##### For an more extensive and in-depth resource, please see Andrea Fortuna's blog post ["Forensic Artifacts: evidences of program execution on Windows systems"](https://www.andreafortuna.org/2018/05/23/forensic-artifacts-evidences-of-program-execution-on-windows-systems/)
 
 ### Amcache
 * Amcache.hve, a registry file located in Windows\Appcompat\Programs
