@@ -6,6 +6,10 @@ AKA uses a custom EnPack (AKA_Triage_Tool.EnPack) for OpenText Encase or a stand
 
 AKA isn't trying to reinvent the wheel, it's just providing an axle for a bunch of free/opensource wheels built by much smarter wheel makers to rotate on.
 
+## Intentions
+
+I'd like this project to be useful to analysts both as a free/open-source tool as well as an analysis quick reference through the README files and  wiki page.  My hope is that junior analysts will be able to use it as a learning tool that can be used in both practice and real world environments.
+
 ## Aside
 
 AKA was created for my freinds and myself.  I develop/maintain it in my spare time.  
