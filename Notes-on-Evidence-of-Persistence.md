@@ -49,3 +49,11 @@
 * COM is a Windows system that enables interaction between software components through the operating system.
 * Adversaries can replace a reference to a legitimate system component with malicious code, which will be executed instead of the legitimate component.
 * Can be detected in the SOFTWARE hive under the '...\Classes\CLSID\' keys
+
+### Scheduled Tasks
+* Files located in '...\Windows\System32\Tasks'
+* Jobs will run at scheduled times
+
+### MS Office Add-In
+* Folder pointed to in SOFTWARE hive "...\Microsoft\Office\16.0\Word\Security\Trusted Locations"
+* The folder is checked for helper DLL's when Office loads.
