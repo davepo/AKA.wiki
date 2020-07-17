@@ -25,7 +25,9 @@ If this project is useful to you, great.  If not, don't use it.  Feel free to of
 2) Ruby, which can be downloaded and installed from here: https://rubyinstaller.org/
 
 ## Acknowledgements 
-AKA relies on a bunch of other pretty great tools that it downloads and runs.  The tools and their authors include:
+##### AKA relies on a bunch of other pretty great tools that it downloads and runs.  
+##### _**Please review all relevant tool licenses to ensure your not violating them with your use case!**_
+##### The tools and their authors include:
 
 #### The Ruby gem [down](https://rubygems.org/gems/down) by Janko Marohnić
 
@@ -39,6 +41,5 @@ AKA relies on a bunch of other pretty great tools that it downloads and runs.  T
 
 #### Mark Russinovich's [Autoruns](https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns)
 
-#### Brian Carrier's [The Sleuth Kit](https://github.com/sleuthkit/sleuthkit/releases/download/sleuthkit-4.9.0/sleuthkit-4.9.0-win32.zip)
-
 #### Arsenal Recon's [Arsenal Imager Mounter](https://github.com/ArsenalRecon/Arsenal-Image-Mounter) 
+_Arsenal Image Mounter is the only external tool that has both a free and paid version.  Please ensure you review the license for the free version to ensure your use case is not in violation._
