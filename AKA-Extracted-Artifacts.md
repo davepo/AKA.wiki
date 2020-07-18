@@ -8,6 +8,10 @@
 _From the filesystem root_
 * $MFT
 
+### Journal File
+_From the filesystem root_
+* $UsnJrnl
+
 ### Registry Files
 _From system32/config_
 * SAM
