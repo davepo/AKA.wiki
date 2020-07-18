@@ -35,8 +35,9 @@ _These are the folder names that could appear under the evidence source folder._
 > USB <br />
 > User_Jumplist_Files <br />
 > User_LNK_Files <br />
+> UsnJournal <br />
 > WBEM_Repository <br />
 
-Event logs, MFT's, prefetch files, jumplist files, and lnk files will all be parsed into csv's which will be located in the same folders as the artifacts.
+Event logs, MFT's, UsnJrnls's, prefetch files, jumplist files, and lnk files will all be parsed into csv's which will be located in the same folders as the artifacts.
 
 Registry files will be ripped by RegRipper and output to the same folders as the artifacts.
