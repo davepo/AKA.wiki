@@ -29,5 +29,5 @@ You can run (_As Administrator!_) the standalone tool against an image file, a m
 > -h or --help : Displays the help text. <br />
 > -s or --source : Must be followed by the source type {img, vol, dir} and then the source location. <br />
 > -o or --output : A directory that AKA will create its exports folder in. <br />
-> --export-only : Can be added as an argument to cause AKA to export artifacts but not run any processing tools. <br />
-> --no-av-scan : Can be added as an argument to cause AKA to export artifacts/run tools/run filters, but skip running the AV scan. <br />
+> --export-only : Will cause AKA to export artifacts but not run any processing tools or AV scans. <br />
+> --no-av-scan : Will cause AKA to export artifacts/run tools/run filters, but skip running the AV scan. <br />
