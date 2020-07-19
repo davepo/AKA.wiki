@@ -33,7 +33,7 @@ If this project is useful to you, great.  If not, don't use it.  Feel free to of
 
 #### The Ruby gem [rubyzip](https://rubygems.org/gems/rubyzip) by Alexander Simonov
 
-#### Joakim Schicht's [Mft2Csv](https://github.com/jschicht/Mft2Csv) and [RawCopy](https://github.com/jschicht/RawCopy)
+#### Joakim Schicht's [Mft2Csv](https://github.com/jschicht/Mft2Csv), [RawCopy](https://github.com/jschicht/RawCopy), [ExtractUsnJrnl](https://github.com/jschicht/ExtractUsnJrnl), and [UsnJrnl2Csv](https://github.com/jschicht/UsnJrnl2Csv)
 
 #### Harlan Carvey's [RegRipper](https://github.com/keydet89/RegRipper2.8)
 
@@ -43,3 +43,5 @@ If this project is useful to you, great.  If not, don't use it.  Feel free to of
 
 #### Arsenal Recon's [Arsenal Imager Mounter](https://github.com/ArsenalRecon/Arsenal-Image-Mounter) 
 _Arsenal Image Mounter is the only external tool that has both a free and paid version.  Please ensure you review the license for the free version to ensure your use case is not in violation._
+
+#### ClamAV's [clamscan](https://www.clamav.net/downloads#otherversions)
